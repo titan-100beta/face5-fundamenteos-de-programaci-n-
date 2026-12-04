@@ -1,10 +1,10 @@
-# Menú del Restaurante El Castillo
+# Menu del Restaurante El Castillo
 # Los productos se guardan como: nombre, categoría y precio base.
 PRODUCTOS = [
     ["Cazuela de mariscos", "Plato fuerte", 30000],
     ["Pasta Alfredo", "Plato fuerte", 28000],
-    ["Ensalada César", "Entrada", 13000],
-    ["Sopa del día", "Entrada", 10000],
+    ["Ensalada Cesar", "Entrada", 13000],
+    ["Sopa del dia", "Entrada", 10000],
     ["Limonada", "Bebida", 7000],
     ["Avena", "Bebida", 6000],
     ["Cheesecake", "Postre", 12000],
@@ -17,7 +17,7 @@ PORCENTAJE_DESCUENTO = 0.15
 
 
 def formato_pesos(valor):
-    """Convierte un número a pesos con separador de miles."""
+    """Convierte un numero a pesos con separador de miles."""
     return f"${valor:,.0f}".replace(",", ".")
 
 
@@ -33,7 +33,7 @@ def calcular_precio_final(categoria, precio_base):
 
 def mostrar_menu():
     """Muestra los productos disponibles."""
-    print("\nMENÚ")
+    print("\nMENU")
     print("-" * 55)
 
     for numero, producto in enumerate(PRODUCTOS, start=1):
@@ -83,7 +83,7 @@ def imprimir_factura(pedido):
     print(f"{'TOTAL A PAGAR:':>42} {formato_pesos(total_pagar):>11}")
     print("=" * 55)
     print(NOMBRE_RESTAURANTE.center(55))
-    print("Vuelve pronto, ten un lindo día".center(55))
+    print("Vuelve pronto, ten un lindo dia".center(55))
     print("=" * 55)
 
 
@@ -98,9 +98,9 @@ def main():
         mostrar_menu()
 
         try:
-            opcion = int(input("Escribe el número del producto: "))
+            opcion = int(input("Escribe el numero del producto: "))
         except ValueError:
-            print("Por favor, escribe un número válido.")
+            print("Por favor, escribe un numero valido.")
             continue
 
         if opcion == 0:
@@ -110,13 +110,13 @@ def main():
             break
 
         if opcion < 1 or opcion > len(PRODUCTOS):
-            print("Esa opción no existe. Intenta de nuevo.")
+            print("Esa opcion no existe. intenta de nuevo.")
             continue
 
         try:
-            cantidad = int(input("¿Cuántas unidades deseas?: "))
+            cantidad = int(input("¿Cuantas unidades deseas?: "))
         except ValueError:
-            print("La cantidad debe ser un número entero.")
+            print("La cantidad debe ser un numero entero.")
             continue
 
         if cantidad <= 0:
